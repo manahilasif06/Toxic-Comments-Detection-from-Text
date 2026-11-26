@@ -11,4 +11,4 @@ End-to-end ML system: TF-IDF + 6 algorithms, evaluated with 10-fold stratified C
 
 Run locally: `pip install -r requirements.txt` then `streamlit run app.py`
 
-Live app: https://YOUR-APP-NAME.streamlit.app
+Live app: https://toxic-comments-detection-from-text-manahilasif06.streamlit.app/
