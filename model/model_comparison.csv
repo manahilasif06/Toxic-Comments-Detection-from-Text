@@ -1,0 +1,9 @@
+,10-fold CV (optimistic),10-fold CV (optimistic),Leave-one-sentence-out (strict),Leave-one-sentence-out (strict),Leave-one-sentence-out (strict),Leave-one-sentence-out (strict)
+,Accuracy,F1,Accuracy,Precision,Recall,F1
+Algorithm,,,,,,
+Decision Tree,1.0,1.0,0.9145,1.0,0.7754137115839244,0.8735019973368842
+Multinomial Naive Bayes,1.0,1.0,0.47923333333333334,0.41111769185210256,0.8508887137728746,0.5543797598334237
+K-Nearest Neighbors,1.0,1.0,0.47923333333333334,0.41111769185210256,0.8508887137728746,0.5543797598334237
+Logistic Regression,1.0,1.0,0.3807,0.3807,1.0,0.5514594046498154
+Linear SVM,1.0,1.0,0.3807,0.3807,1.0,0.5514594046498154
+Random Forest,1.0,1.0,0.3807,0.3807,1.0,0.5514594046498154
